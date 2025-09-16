@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - The Cookie Corner</title>
+    <link rel="stylesheet" href="tempaltes/style.css">
+    <link rel="icon" href="images/web icon.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">The Cookie Corner 🍪✨</a>
+        <button class="menu-toggle" aria-label="Toggle menu">Menu ☰</button>
+        <nav>
+            <a href="index.html">Home 🏠</a>
+            <a href="shop.html" class="active">Shop 🛍️</a>
+            <a href="about.htm">About 📖</a>
+            <a href="contact.html">Contact ✉️</a>
+            <a href="cart.html" class="cart-link">Cart (0) 🛒</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <h2>Our Signature Cookies</h2>
+            <div style="max-width:800px;margin:1rem auto 0 auto;">
+                <input id="shop-search" type="search" placeholder="🔍 Search cookies by name or ingredients..." style="width:100%;padding:15px 20px;border:2px solid #e9ecef;border-radius:25px;font-size:1.1rem;transition:all 0.3s ease;background:#fafafa;">
+            </div>
+        </section>
+
+        <section class="product-grid">
+            <div class="product-card">
+                <img src="images/cookie2.png" alt="Classic Chocolate Chip Cookie">
+                <h3>Classic Chocolate Chip 🍪</h3>
+                <p class="price">EGP 35.00</p>
+                <p class="ingredients">Ingredients: butter, sugar, eggs, flour, chocolate chips</p>
+                <button class="add-to-cart-btn" data-id="1" data-name="Classic Chocolate Chip" data-price="35">Add to Cart</button>
+                <button class="info-btn" data-cookie="classic-chocolate">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Double Chocolate Fudge.jpg" alt="Double Chocolate Fudge Cookie">
+                <h3>Double Chocolate Fudge 🍫</h3>
+                <p class="price">EGP 40.00</p>
+                <p class="ingredients">Ingredients: cocoa, dark chocolate, butter, sugar, flour</p>
+                <button class="add-to-cart-btn" data-id="2" data-name="Double Chocolate Fudge" data-price="40">Add to Cart</button>
+                <button class="info-btn" data-cookie="double-chocolate">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Oatmeal Raisin Spice.jpg" alt="Oatmeal Raisin Spice Cookie">
+                <h3>Oatmeal Raisin Spice 🥣</h3>
+                <p class="price">EGP 30.00</p>
+                <p class="ingredients">Ingredients: oats, raisins, cinnamon, butter, sugar</p>
+                <button class="add-to-cart-btn" data-id="3" data-name="Oatmeal Raisin Spice" data-price="30">Add to Cart</button>
+                <button class="info-btn" data-cookie="oatmeal-raisin">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Peanut Butter.jpg" alt="Peanut Butter">
+                <h3>Peanut Butter 🥜</h3>
+                <p class="price">EGP 38.00</p>
+                <p class="ingredients">Ingredients: peanut butter, butter, sugar, eggs, flour</p>
+                <button class="add-to-cart-btn" data-id="4" data-name="Peanut Butter" data-price="38">Add to Cart</button>
+                <button class="info-btn" data-cookie="peanut-butter">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Red Velvet.jpg" alt="Red Velvet">
+                <h3>Red Velvet ❤️</h3>
+                <p class="price">EGP 42.00</p>
+                <p class="ingredients">Ingredients: cocoa, vanilla, butter, sugar, flour</p>
+                <button class="add-to-cart-btn" data-id="5" data-name="Red Velvet" data-price="42">Add to Cart</button>
+                <button class="info-btn" data-cookie="red-velvet">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Lotus Biscoff .jpg" alt="Lotus Biscoff">
+                <h3>Lotus Biscoff 🍯</h3>
+                <p class="price">EGP 45.00</p>
+                <p class="ingredients">Ingredients: biscoff spread, butter, sugar, flour</p>
+                <button class="add-to-cart-btn" data-id="6" data-name="Lotus Biscoff" data-price="45">Add to Cart</button>
+                <button class="info-btn" data-cookie="lotus-biscoff">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Red Velvet.jpg" alt="Strawberry Red Velvet">
+                <h3>Strawberry Red Velvet</h3>
+                <p class="price">EGP 44.00</p>
+                <p class="ingredients">Ingredients: cocoa, vanilla, strawberry bits, butter, sugar, flour</p>
+                <button class="add-to-cart-btn" data-id="9" data-name="Strawberry Red Velvet" data-price="44">Add to Cart</button>
+                <button class="info-btn" data-cookie="strawberry-red-velvet">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Oatmeal Raisin Spice.jpg" alt="Cinnamon Oat Crunch">
+                <h3>Cinnamon Oat Crunch</h3>
+                <p class="price">EGP 33.00</p>
+                <p class="ingredients">Ingredients: oats, cinnamon, brown sugar, butter, flour</p>
+                <button class="add-to-cart-btn" data-id="10" data-name="Cinnamon Oat Crunch" data-price="33">Add to Cart</button>
+                <button class="info-btn" data-cookie="cinnamon-oat">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Peanut Butter.jpg" alt="Chocolate Peanut Swirl">
+                <h3>Chocolate Peanut Swirl</h3>
+                <p class="price">EGP 49.00</p>
+                <p class="ingredients">Ingredients: peanut butter, chocolate chunks, butter, sugar, flour</p>
+                <button class="add-to-cart-btn" data-id="11" data-name="Chocolate Peanut Swirl" data-price="49">Add to Cart</button>
+                <button class="info-btn" data-cookie="chocolate-peanut">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/logo.jpg" alt="White Chocolate Macadamia">
+                <h3>White Chocolate Macadamia</h3>
+                <p class="price">EGP 46.00</p>
+                <p class="ingredients">Ingredients: white chocolate, macadamia nuts, butter, sugar, flour</p>
+                <button class="add-to-cart-btn" data-id="7" data-name="White Chocolate Macadamia" data-price="46">Add to Cart</button>
+                <button class="info-btn" data-cookie="white-chocolate-macadamia">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/logo.jpg" alt="Salted Caramel Chip">
+                <h3>Salted Caramel Chip</h3>
+                <p class="price">EGP 48.00</p>
+                <p class="ingredients">Ingredients: caramel chips, sea salt, butter, sugar, flour</p>
+                <button class="add-to-cart-btn" data-id="8" data-name="Salted Caramel Chip" data-price="48">Add to Cart</button>
+                <button class="info-btn" data-cookie="salted-caramel">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Double Chocolate Fudge.jpg" alt="Triple Chocolate Delight">
+                <h3>Triple Chocolate Delight</h3>
+                <p class="price">EGP 52.00</p>
+                <p class="ingredients">Ingredients: dark chocolate, milk chocolate, white chocolate, butter, sugar, flour</p>
+                <button class="add-to-cart-btn" data-id="12" data-name="Triple Chocolate Delight" data-price="52">Add to Cart</button>
+                <button class="info-btn" data-cookie="triple-chocolate">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Oatmeal Raisin Spice.jpg" alt="Cranberry Orange Bliss">
+                <h3>Cranberry Orange Bliss</h3>
+                <p class="price">EGP 41.00</p>
+                <p class="ingredients">Ingredients: dried cranberries, orange zest, butter, sugar, flour, vanilla</p>
+                <button class="add-to-cart-btn" data-id="13" data-name="Cranberry Orange Bliss" data-price="41">Add to Cart</button>
+                <button class="info-btn" data-cookie="cranberry-orange">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Peanut Butter.jpg" alt="Almond Joy Cookie">
+                <h3>Almond Joy Cookie</h3>
+                <p class="price">EGP 47.00</p>
+                <p class="ingredients">Ingredients: almonds, coconut, chocolate chips, butter, sugar, flour</p>
+                <button class="add-to-cart-btn" data-id="14" data-name="Almond Joy Cookie" data-price="47">Add to Cart</button>
+                <button class="info-btn" data-cookie="almond-joy">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Red Velvet.jpg" alt="Lemon Zest Sugar">
+                <h3>Lemon Zest Sugar</h3>
+                <p class="price">EGP 36.00</p>
+                <p class="ingredients">Ingredients: lemon zest, lemon juice, sugar, butter, flour, vanilla</p>
+                <button class="add-to-cart-btn" data-id="15" data-name="Lemon Zest Sugar" data-price="36">Add to Cart</button>
+                <button class="info-btn" data-cookie="lemon-zest">ℹ️ Info</button>
+            </div>
+            <div class="product-card">
+                <img src="images/Lotus Biscoff .jpg" alt="Maple Walnut Crunch">
+                <h3>Maple Walnut Crunch</h3>
+                <p class="price">EGP 44.00</p>
+                <p class="ingredients">Ingredients: maple syrup, walnuts, butter, brown sugar, flour, cinnamon</p>
+                <button class="add-to-cart-btn" data-id="16" data-name="Maple Walnut Crunch" data-price="44">Add to Cart</button>
+                <button class="info-btn" data-cookie="maple-walnut">ℹ️ Info</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>Contact</h4>
+                <p>📞 +20 123 456 7890</p>
+                <p>✉️ hello@cookiecorner.com</p>
+                <p>📍 Cairo, Egypt</p>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <p class="social-links" aria-label="Social links">
+                    <a href="#" title="Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" title="Twitter" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+                </p>
+            </div>
+            <div>
+                <h4>Hours</h4>
+                <p>Daily: 9am – 9pm</p>
+            </div>
+        </div>
+        <p>&copy; 2025 The Cookie Corner. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Cookie Info Modal -->
+    <div id="cookie-modal" class="cookie-modal">
+        <div class="cookie-modal-content">
+            <div class="cookie-modal-header">
+                <h2 id="modal-cookie-name">Cookie Information</h2>
+                <button class="close-modal" onclick="closeCookieModal()">&times;</button>
+            </div>
+            <div id="modal-content">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

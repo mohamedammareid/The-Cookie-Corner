@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cookie Corner</title>
+    <link rel="icon" href="images/web icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="tempaltes/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">The Cookie Corner 🍪✨</a>
+        <button class="menu-toggle" aria-label="Toggle menu">Menu ☰</button>
+        <nav>
+            <a href="index.html" class="active">Home 🏠</a>
+            <a href="shop.html">Shop 🛍️</a>
+            <a href="about.htm">About 📖</a>
+            <a href="contact.html">Contact ✉️</a>
+            <a href="cart.html" class="cart-link">Cart (0) 🛒</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-inner">
+                <div class="hero-media">
+                    <img src="images/logo.jpg" alt="Cookie Corner" class="brand-logo rounded shadow">
+                </div>
+                <div class="hero-copy">
+                    <h1>Artisanal cookies, baked with love 🍪💖</h1>
+                    <p>Experience the perfect bite. Every single time.</p>
+                    <a href="shop.html" class="button-primary">Explore Our Cookies →</a>
+                    <div class="trust-badges stagger">
+                        <span class="badge">Fresh Daily</span>
+                        <span class="badge">Free Delivery 30m</span>
+                        <span class="badge">5★ Rated</span>
+                    </div>
+                </div>
+            </div>
+            <div class="cookie-promo rounded shadow">
+                <div class="cookie-image" aria-hidden="true"></div>
+                <div class="promo-content">
+                    <h3>Semi‑Sweet Chocolate Chunk Cookie</h3>
+                    <p>Chunky, gooey, and sprinkled with flaky sea salt. Pure bliss.</p>
+                    <div class="promo-actions">
+                        <a href="shop.html" class="promo-btn">Order Now</a>
+                        <a href="about.htm" class="promo-btn secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-slider reveal" aria-label="Cookie highlights">
+            <div class="slides">
+                <div class="slide" style="background-image:url('images/Double Chocolate Fudge.jpg')"></div>
+                <div class="slide" style="background-image:url('images/Red Velvet.jpg')"></div>
+                <div class="slide" style="background-image:url('images/Lotus Biscoff .jpg')"></div>
+            </div>
+            <div class="controls">
+                <button class="prev" aria-label="Previous">‹</button>
+                <button class="next" aria-label="Next">›</button>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🍪</div>
+                    <h3>Fresh Daily</h3>
+                    <p>Baked fresh every morning with premium ingredients</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Free delivery within Cairo in under 30 minutes</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💝</div>
+                    <h3>Custom Orders</h3>
+                    <p>Special occasions? We create custom cookie arrangements</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-cookies">
+            <h2>Our Most Popular Cookies</h2>
+            <div class="popular-grid">
+                <div class="popular-card">
+                    <img src="images/Double Chocolate Fudge.jpg" alt="Double Chocolate Fudge">
+                    <h4>Double Chocolate Fudge</h4>
+                    <p>Rich, decadent, and absolutely irresistible</p>
+                </div>
+                <div class="popular-card">
+                    <img src="images/Red Velvet.jpg" alt="Red Velvet">
+                    <h4>Red Velvet</h4>
+                    <p>Classic flavor with a modern twist</p>
+                </div>
+                <div class="popular-card">
+                    <img src="images/Lotus Biscoff .jpg" alt="Lotus Biscoff">
+                    <h4>Lotus Biscoff</h4>
+                    <p>Caramelized cookie perfection</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"These are the best cookies I've ever had! The chocolate chunk is absolutely divine."</p>
+                    <div class="testimonial-author">
+                        <strong>Sarah M.</strong>
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Fresh, delicious, and delivered right to my door. The Cookie Corner never disappoints!"</p>
+                    <div class="testimonial-author">
+                        <strong>Ahmed K.</strong>
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Perfect for special occasions. The custom orders are always a hit at our events!"</p>
+                    <div class="testimonial-author">
+                        <strong>Mariam F.</strong>
+                        <span>⭐⭐⭐⭐⭐</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>Contact</h4>
+                <p>📞 +20 123 456 7890</p>
+                <p>✉️ hello@cookiecorner.com</p>
+                <p>📍 Cairo, Egypt</p>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <p class="social-links" aria-label="Social links">
+                    <a href="#" title="Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" title="Twitter" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+
+        
+                </p>
+            </div>
+            <div>
+                <h4>Hours</h4>
+                <p>Daily: 9am – 9pm</p>
+            </div>
+        </div>
+        <p>&copy; 2025 The Cookie Corner. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
